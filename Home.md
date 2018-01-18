@@ -1,4 +1,4 @@
-Welcome to the Prediction-Chances-of-Indian-Cricket-Team-Winning wiki!
+Welcome to the Prediction-Chances-of-Australian-Cricket-Team-Winning wiki!
 
 
 Im trying to predict the winning chances of Australian Cricket team provided Steven Smith is playing.
